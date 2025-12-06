@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run query_rag",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/query_rag.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}

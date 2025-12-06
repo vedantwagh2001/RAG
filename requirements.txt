@@ -1,0 +1,7 @@
+langchain>=0.0.200
+faiss-cpu              # or faiss-gpu if you have GPU
+python-dotenv
+openai
+tqdm
+# If you prefer chroma instead of faiss:
+# chromadb
